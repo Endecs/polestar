@@ -167,7 +167,7 @@ test('a camp left after a dwell is back once FORGET has passed, the player stand
 });
 
 // Inputs with a time or an arrival of their own, which the kept look at the step must not hold past.
-test('a field goal whose place could not be converted yet is looked at again, the player standing still', () => {
+test('a field goal whose place could not be placed yet is looked at again, the player standing still', () => {
 	const out = run(
 		`wait(2)
 		local first = arrow()
